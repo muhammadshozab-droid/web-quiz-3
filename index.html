@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Campus Store Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Campus Store Dashboard</h1>
+        <p>Customer service counter</p>
+    </header>
+
+    <main>
+        <section class="panel">
+            <h2>Stock and Promotions</h2>
+            <h3>Available Electronics</h3>
+            <ul id="electronics-list"></ul>
+
+            <p><strong>Total catalogue value:</strong> <span id="total-price"></span></p>
+
+            <div id="laptop-promotion"></div>
+
+            <h3>Six-product preview</h3>
+            <ul id="preview-list"></ul>
+
+            <h3>Selected Product</h3>
+            <p id="selected-product"></p>
+        </section>
+
+        <section class="panel">
+            <h2>Customer Welcome</h2>
+            <button id="customer-button">Load demo customer</button>
+            <label class="test-option">
+                <input type="checkbox" id="welcome-error">
+                Simulate welcome-message error (test)
+            </label>
+            <div id="customer-details">
+                <p>No customer loaded yet.</p>
+            </div>
+            <p id="welcome-message"></p>
+        </section>
+
+        <section class="panel">
+            <h2>Technology News</h2>
+            <button id="news-button">Retry / Refresh News</button>
+            <div id="news-list">Loading news...</div>
+        </section>
+    </main>
+
+    <footer>
+        <p>Campus Store Dashboard - Web Engineering Quiz</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
